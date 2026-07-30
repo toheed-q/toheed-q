@@ -147,31 +147,7 @@ VS Code
 
 Additional technologies: ASP.NET Core • Blazor • .NET MAUI • WPF • Entity Framework Core • SQL Server • SignalR • Clean Architecture • MVVM • REST APIs
 
-🌟 Selected Projects
 
-📦 Distribution Management System
-
-.NET 8 • WPF • MVVM • Entity Framework Core • SQLite
-
-A secure, POS-integrated inventory and distribution system with real-time stock, sales, ledger tracking, role-based access, password protection, and approval workflows.
-
-🤖 Smart Tales & Task App
-
-Blazor Hybrid • .NET MAUI • OpenAI API • OCR • TTS • FastAPI
-
-A cross-platform AI-powered application combining storytelling, task management, OCR, text-to-speech, and external API integrations.
-
-🏢 HallMasterPro
-
-Blazor Static SSR • .NET • SQL Server • EF Core • SignalR
-
-A modular full-stack management platform featuring role-based access, payments, notifications, reports, multi-entity workflows, and real-time dashboard updates.
-
-📚 FableNest E-Commerce Bookstore
-
-ASP.NET Core • Razor Pages • EF Core • SQL Server
-
-A complete e-commerce solution with authentication, product catalog, shopping cart, payment integration, order management, inventory control, and an admin dashboard.
 
 <div align="center">
 
