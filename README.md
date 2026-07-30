@@ -8,13 +8,13 @@ I build secure, scalable, and maintainable applications across web, desktop, mob
 
 
 
-📍 Islamabad, Pakistan  •  
+📍 Islamabad, Pakistan  
 
 </div>
 
 👨‍💻 About Me
 
-I am a Full-Stack .NET Developer with 3+ years of experience building business-focused software using modern Microsoft and web technologies.
+I am a Full-Stack .NET Developer with 2+ years of experience building business-focused software using modern Microsoft and web technologies.
 
 My core expertise is in C#, .NET, ASP.NET Core, Blazor, .NET MAUI, WPF, REST APIs, Entity Framework Core, SQL Server, and Azure. I enjoy transforming complex requirements into reliable products with clean architecture, secure authentication, optimized databases, and intuitive user experiences.
 
