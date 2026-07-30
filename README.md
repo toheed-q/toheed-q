@@ -1,6 +1,6 @@
 <div align="center">
 
-Hi, I'm Toheed Qureshi 👋
+Hi, I'm Toheed Qureshi
 
 Full-Stack .NET Developer | ASP.NET Core • Blazor • .NET MAUI • WPF • Angular • React
 
