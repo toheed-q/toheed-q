@@ -8,7 +8,7 @@ I build secure, scalable, and maintainable applications across web, desktop, mob
 
 
 
-📍 Islamabad, Pakistan  •  🌍 Interested in remote and international opportunities
+📍 Islamabad, Pakistan  •  
 
 </div>
 
